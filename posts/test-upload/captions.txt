@@ -1,4 +1,0 @@
-=== FACEBOOK ===
-TEXT:
-Test upload.
-HASHTAGS: DartaNepal
